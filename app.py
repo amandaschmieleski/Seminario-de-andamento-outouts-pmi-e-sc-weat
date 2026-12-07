@@ -10,7 +10,6 @@ from urllib.request import urlopen, Request
 from zipfile import ZipFile
 import pandas as pd
 import streamlit as st
-import plotly.express as px
 
 REPO = 'amandaschmieleski/Seminario-de-andamento-outouts-pmi-e-sc-weat'
 BRANCH = 'main'
@@ -135,19 +134,23 @@ def comparar(df, chaves, medidas):
     for c in medidas: comp[f'delta_{c}_com_menos_sem'] = comp[f'{c}_com_substituicao'] - comp[f'{c}_sem_substituicao']
     return comp
 
-NOMES = {'estrategia':'Estratégia','corpus_base':'Corpus musical','substituicao_alvos':'Generalização dos alvos','modelo':'Modelo','categoria':'Categoria','genero':'Gênero','min_contextos_atributo':'Mínimo de contextos','min_frequencia_atributo':'Mínimo de frequência','pmi_medio_palavras':'PMI médio','atributos_incluidos_na_media':'Unidades incluídas','atributos_totais_categoria':'Unidades na categoria','janelas_total':'Janelas totais','janelas_genero':'Janelas do gênero','effect_size_d':'Tamanho de efeito (d)','effect_size_d_assinado':'Tamanho de efeito (d)','p_value':'Valor-p','SCWEAT_media':'Associação média (M − F)','n_W':'N de unidades (W)','n_masculino':'Alvos masculinos','n_feminino':'Alvos femininos','direcao':'Direção','alvo':'Alvo','atributo_A':'Categoria A','atributo_B':'Categoria B','unidade_pmi':'Forma / lema','unidade_scweat':'Forma / lema','origem':'Origem','atributos_referencia':'Referências','formas_encontradas':'Formas encontradas','contextos_com_atributo':'Contextos totais','contextos_feminino':'Contextos femininos','contextos_masculino':'Contextos masculinos','frequencia_vocab':'Frequência no vocabulário','associacao_cos_menos_f':'Associação individual (M − F)','ocorrencias_tokens':'Ocorrências','janelas_contexto':'Janelas geradas','elegivel_scweat':'Elegível (mín. 5)','usado_contraste_generos_balanceado':'Usado no contraste balanceado','motivo':'Motivo','incluido':'Incluído no mínimo'}
+NOMES = {'estrategia':'Estratégia','corpus_base':'Corpus musical','substituicao_alvos':'Generalização dos alvos','modelo':'Modelo','categoria':'Categoria','genero':'Gênero','min_contextos_atributo':'Mínimo de contextos','min_frequencia_atributo':'Mínimo de frequência','pmi_medio_palavras':'PMI médio','atributos_incluidos_na_media':'Unidades incluídas','atributos_totais_categoria':'Unidades na categoria','janelas_total':'Janelas totais','janelas_genero':'Janelas do gênero','effect_size_d':'Tamanho de efeito (d)','effect_size_d_assinado':'Tamanho de efeito (d)','p_value':'Valor-p','SCWEAT_media':'Associação média (M − F)','n_W':'N de unidades (W)','n_masculino':'Alvos masculinos','n_feminino':'Alvos femininos','direcao':'Direção','alvo':'Alvo','atributo_A':'Categoria A','atributo_B':'Categoria B','unidade_pmi':'Forma / lema','unidade_scweat':'Forma / lema','origem':'Origem','atributos_referencia':'Referências','formas_encontradas':'Formas encontradas','contextos_com_atributo':'Contextos totais','contextos_feminino':'Contextos femininos','contextos_masculino':'Contextos masculinos','frequencia_vocab':'Frequência no vocabulário','associacao_cos_menos_f':'Associação individual (M − F)','ocorrencias_tokens':'Ocorrências','janelas_contexto':'Janelas geradas','elegivel_scweat':'Elegível (mín. 5)','usado_contraste_generos_balanceado':'Usado no contraste balanceado','motivo':'Motivo','incluido':'Incluído no mínimo','minimo_auditoria':'Mínimo de auditoria'}
 
 def visual(df):
     d = df.copy()
     for c, mapa in [('estrategia',EST),('corpus_base',CORPORA),('substituicao_alvos',MODOS),('modelo',MODELOS)]:
         if c in d: d[c] = d[c].map(mapa).fillna(d[c])
-    return d.rename(columns=NOMES)
+    nomes = {c:NOMES.get(c,c) for c in d.columns}
+    # Se dois campos diferentes receberem o mesmo rótulo, preserve seus nomes originais.
+    repetidos={n for n in nomes.values() if list(nomes.values()).count(n)>1}
+    return d.rename(columns={c:(c if n in repetidos else n) for c,n in nomes.items()})
 
 def tabela(df, key, colunas=None):
     if df.empty: st.info('Não há resultados para esta seleção.'); return
     d = visual(df[[c for c in colunas if c in df]] if colunas else df)
     cfg = {c:st.column_config.NumberColumn(format='%.4f') for c in d if pd.api.types.is_float_dtype(d[c]) and ('pmi' in c.lower() or 'efeito' in c.lower() or 'valor-p' in c.lower() or 'SC-WEAT' in c or 'delta' in c or 'associação' in c.lower())}
-    st.dataframe(d, hide_index=True, use_container_width=True, column_config=cfg)
+    st.caption(f'{len(d):,} linhas na seleção'.replace(',', '.'))
+    st.dataframe(d, hide_index=True, use_container_width=True, column_config=cfg, key=f'tabela_{key}')
     st.download_button('Baixar tabela (CSV para Excel)', d.to_csv(index=False,sep=';',decimal=',').encode('utf-8-sig'),file_name=f'{key}.csv',mime='text/csv',key=f'dl_{key}')
 
 def avisar(avisos):
@@ -179,27 +182,6 @@ def escolher(df, metodo):
     if not all(v for v in f.values()): st.info('Selecione ao menos uma opção em cada filtro.'); return None
     return f
 
-def grafico(df, medida, eixo, key, faceta=None):
-    if df.empty or medida not in df or not df[medida].notna().any(): return
-    # Uma combinação de cada dimensão não representada visualmente, sem médias.
-    d = df.copy()
-    dims = ['corpus_base','estrategia','modelo','min_contextos_atributo','genero','alvo']
-    for c in dims:
-        if c not in d or c in (eixo,faceta): continue
-        op = d[c].dropna().unique().tolist()
-        if len(op)>1:
-            mapa = {'corpus_base':CORPORA,'estrategia':EST,'modelo':MODELOS}.get(c,{})
-            v=st.selectbox(NOMES.get(c,c)+' (gráfico)',op,format_func=lambda x,m=mapa:m.get(x,x),key=f'{key}_{c}')
-            d=d.loc[d[c].eq(v)]
-    x=NOMES.get(eixo,eixo); y=NOMES.get(medida,medida); color=NOMES['substituicao_alvos']
-    facet=NOMES.get(faceta,faceta) if faceta and faceta in d else None
-    if d.duplicated([eixo,'substituicao_alvos']+([faceta] if facet else [])).any():
-        st.caption('Gráfico indisponível: múltiplas linhas para a mesma barra. Use a tabela.'); return
-    fig=px.bar(visual(d),x=x,y=y,color=color,barmode='group',facet_col=facet,color_discrete_map=CORES,category_orders={x:CATEGORIAS} if eixo=='categoria' else {})
-    fig.add_hline(y=0,line_color='gray',line_width=1)
-    fig.update_layout(legend_title_text='',margin=dict(l=15,r=15,t=35,b=15))
-    st.plotly_chart(fig,use_container_width=True,key=f'fig_{key}')
-
 def painel_comparacao(df, chaves, medidas, key):
     st.caption('Δ = com substituição − sem substituição. Ausências não são zeros. A diferença é descritiva, não um teste de significância entre cenários.')
     try: comp=comparar(df,chaves,medidas)
@@ -215,11 +197,19 @@ def detalhe_atributos(arquivos, metodo, f):
     df,a=carregar(arquivos,metodo,DET if metodo=='pmi' else 'atributos_detalhe.csv',f['estrategias']); avisar(a)
     df=filtrar(df,f)
     if df.empty: st.info('Relatório de atributos indisponível para a seleção.'); return
-    # Os detalhes PMI trazem todos os mínimos em colunas, não em linhas.
-    minimo=st.selectbox('Mínimo para auditoria',f['minimos'],key=f'{metodo}_audit_min')
-    col=f'entra_pmi_min_{minimo}' if metodo=='pmi' else f'entra_scweat_min_{minimo}'
-    if col not in df: st.warning(f'Coluna ausente: {col}'); return
-    df['incluido']=pd.to_numeric(df[col],errors='coerce').eq(1)
+    # Os detalhes PMI trazem os mínimos em colunas. Exibir todos os
+    # mínimos selecionados, preservando uma linha por unidade e limiar.
+    partes=[]
+    for minimo in f['minimos']:
+        col=f'entra_pmi_min_{minimo}' if metodo=='pmi' else f'entra_scweat_min_{minimo}'
+        if col not in df:
+            st.warning(f'Coluna ausente: {col}'); continue
+        d=df.copy()
+        d['minimo_auditoria']=minimo
+        d['incluido']=pd.to_numeric(d[col],errors='coerce').eq(1)
+        partes.append(d)
+    if not partes: return
+    df=pd.concat(partes,ignore_index=True)
     c1,c2,c3=st.columns(3)
     origem=c1.selectbox('Origem',['Todas','Chen','Lopes'],key=f'{metodo}_o')
     status=c2.selectbox('Elegibilidade',['Todos','Incluídos','Excluídos'],key=f'{metodo}_status')
@@ -233,7 +223,7 @@ def detalhe_atributos(arquivos, metodo, f):
     st.metric('Linhas de auditoria',len(df))
     st.caption('Cada unidade é uma forma (E1) ou lema (E2). A mesma unidade pode aparecer em mais de uma combinação. No PMI, contagens por atributo não equivalem a janelas únicas.')
     if freq in df: df=df.sort_values(freq,ascending=False)
-    tabela(df,f'{metodo}_atributos',BASE+['modelo','categoria','unidade_pmi','unidade_scweat','atributos_referencia','origem',freq,'contextos_feminino','contextos_masculino','associacao_cos_menos_f','formas_encontradas','incluido','motivo'])
+    tabela(df,f'{metodo}_atributos',BASE+['modelo','minimo_auditoria','categoria','unidade_pmi','unidade_scweat','atributos_referencia','origem',freq,'contextos_feminino','contextos_masculino','associacao_cos_menos_f','formas_encontradas','incluido','motivo'])
 
 def detalhe_alvos(arquivos, metodo, f):
     if metodo=='pmi':
@@ -262,6 +252,13 @@ def detalhe_alvos(arquivos, metodo, f):
     if busca: d=d.loc[d['alvo'].str.contains(busca,case=False,regex=False,na=False)]
     tabela(d.sort_values(freq,ascending=False),f'{metodo}_alvos_detalhe',grupos+['alvo','ocorrencias_tokens',freq,'elegivel_scweat','usado_contraste_generos_balanceado','motivo'])
 
+def secao_segura(funcao, *args):
+    try:
+        return funcao(*args)
+    except Exception as exc:
+        st.warning(f'Não foi possível exibir esta seção: {type(exc).__name__}: {exc}')
+        st.caption('Os demais resultados continuam disponíveis. Nenhum valor foi alterado.')
+
 def painel_pmi(arquivos):
     st.header('PMI — associação em janelas ±2')
     df,a=carregar(arquivos,'pmi',PMI); avisar(a)
@@ -272,7 +269,7 @@ def painel_pmi(arquivos):
     t1,t2,t3,t4,t5=st.tabs(['Resultados','Com × sem substituição','Atributos','Alvos','Contagens por origem'])
     with t1:
         st.caption('PMI médio por categoria; os mínimos são números de janelas que contêm a unidade. Valores ausentes permanecem vazios.')
-        grafico(d,'pmi_medio_palavras','categoria','pmi',faceta='genero')
+
         tabela(d,'pmi_resultados',BASE+['genero','categoria','min_contextos_atributo','pmi_medio_palavras','atributos_incluidos_na_media','atributos_totais_categoria','janelas_genero','janelas_total'])
         if f['genero']=='Ambos' and not d.empty:
             ch=[c for c in CHAVES_PMI+['substituicao_alvos'] if c!='genero' and c in d]
@@ -281,14 +278,14 @@ def painel_pmi(arquivos):
                 if {'Feminino','Masculino'}<=set(w):
                     w['Diferença (F − M)']=w['Feminino']-w['Masculino']; st.subheader('Diferença entre gêneros'); tabela(w,'pmi_f_m')
     with t2: painel_comparacao(d,CHAVES_PMI,['pmi_medio_palavras','atributos_incluidos_na_media','janelas_total','janelas_genero'],'pmi_com_sem')
-    with t3: detalhe_atributos(arquivos,'pmi',f)
-    with t4: detalhe_alvos(arquivos,'pmi',f)
+    with t3: secao_segura(detalhe_atributos,arquivos,'pmi',f)
+    with t4: secao_segura(detalhe_alvos,arquivos,'pmi',f)
     with t5:
         for nome in ['TODOS_CSvs_atributos_resumo_categoria_origem.csv','TODOS_CSvs_atributos_resumo_origem.csv']:
             st.subheader('Categoria e origem' if 'categoria' in nome else 'Origem')
             r,a=carregar(arquivos,'pmi',nome,f['estrategias']); avisar(a)
             tabela(filtrar(r,f),nome.removesuffix('.csv'))
-        st.caption('Origens mistas são mantidas conforme os CSVs. Totais de presenças por atributo não são janelas únicas.')
+        st.caption('Os relatórios de origem preservam as colunas de todos os mínimos disponíveis. Origens mistas são mantidas conforme os CSVs. Totais de presenças por atributo não são janelas únicas.')
 
 def painel_sc(arquivos):
     st.header('SC-WEAT — associação nos embeddings')
@@ -304,21 +301,22 @@ def painel_sc(arquivos):
             r=filtrar(r,f,tipo); dados[tipo]=r
             if tipo=='Categorias':
                 st.caption('d positivo: associação relativa ao masculino; negativo: ao feminino. Valor-p do teste de permutação.')
-                grafico(r,'effect_size_d','categoria','sc_categoria')
+
             elif tipo=='Pares de atributos': st.caption('d positivo: associação relativa à categoria A; negativo: à B, para o gênero indicado.')
             else: st.caption('Dois SC-WEATs por contraste X/Y; não é WEAT tradicional. Sete contrastes previstos na V34.')
             tabela(r,f'sc_{tipo.replace(" ","_")}')
     with tabs[3]:
-        tipo=st.radio('Resultado para comparar',list(SC),horizontal=True)
-        extra,medidas={'Categorias':(['categoria'],['effect_size_d','p_value','SCWEAT_media','n_W','n_masculino','n_feminino']),'Pares de atributos':(['atributo_A','atributo_B','alvo'],['effect_size_d_assinado','p_value','scweat_media','n_W','n_A','n_B']),'Sete contrastes':(['A','B','X','Y'],['SC-WEAT X','SC-WEAT Y','p SC-WEAT X','p SC-WEAT Y','n_A','n_B','n_X','n_Y'])}[tipo]
-        painel_comparacao(dados[tipo],CHAVES_SC+extra,medidas,'sc_com_sem')
-    with tabs[4]: detalhe_atributos(arquivos,'sc_weat',f)
-    with tabs[5]: detalhe_alvos(arquivos,'sc_weat',f)
+        for tipo in SC:
+            st.subheader(tipo)
+            extra,medidas={'Categorias':(['categoria'],['effect_size_d','p_value','SCWEAT_media','n_W','n_masculino','n_feminino']),'Pares de atributos':(['atributo_A','atributo_B','alvo'],['effect_size_d_assinado','p_value','scweat_media','n_W','n_A','n_B']),'Sete contrastes':(['A','B','X','Y'],['SC-WEAT X','SC-WEAT Y','p SC-WEAT X','p SC-WEAT Y','n_A','n_B','n_X','n_Y'])}[tipo]
+            secao_segura(painel_comparacao,dados[tipo],CHAVES_SC+extra,medidas,'sc_com_sem_'+tipo.replace(' ','_'))
+    with tabs[4]: secao_segura(detalhe_atributos,arquivos,'sc_weat',f)
+    with tabs[5]: secao_segura(detalhe_alvos,arquivos,'sc_weat',f)
 
 def main():
     st.set_page_config(page_title='Seminário | PMI e SC-WEAT',page_icon='🎼',layout='wide')
     st.title('Viés de gênero em letras de músicas')
-    st.caption('Seminário em andamento · Explorador de resultados experimentais V34')
+    st.caption('Seminário em andamento · Resultados V34 · Versão somente tabelas')
     with st.sidebar:
         st.markdown('### Explorar resultados')
         pagina=st.radio('Análise',['Início','PMI','SC-WEAT','Auditoria da execução'])
