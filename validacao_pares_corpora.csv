@@ -1,0 +1,7 @@
+﻿corpus_base,status,n_registros,campos_verificados
+forro,metadados_pareados,11103,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+funk,metadados_pareados,5620,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+mpb,metadados_pareados,16153,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+sertanejo,metadados_pareados,24123,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+merged_df,metadados_pareados,111910,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+pagode,metadados_pareados,7415,linha_original_aproximada; Nome da Música; Artista; Gênero Musical

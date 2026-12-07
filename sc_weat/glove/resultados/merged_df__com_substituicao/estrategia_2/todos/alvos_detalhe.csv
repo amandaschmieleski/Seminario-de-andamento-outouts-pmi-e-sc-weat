@@ -1,0 +1,9 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,genero,alvo,frequencia_vocab,elegivel_scweat,min_frequencia_alvos,motivo,usado_contraste_generos_balanceado,corpus_base,substituicao_alvos
+merged_df__com_substituicao,glove,2,todos,Feminino,ela_similares,127477,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Feminino,familia_fem,20754,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Feminino,nome_fem,41680,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Feminino,outros_fem,2930,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Masculino,ele_similares,104638,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Masculino,familia_masc,25868,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Masculino,nome_masc,36185,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Masculino,outros_masc,4175,1,5,usado,1,merged_df,com_substituicao

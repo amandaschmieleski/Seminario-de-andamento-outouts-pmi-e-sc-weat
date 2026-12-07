@@ -1,0 +1,5 @@
+﻿csv_origem,estrategia,conjunto_atributos,n_documentos,tokens_total,substituicoes,tokens_ambiguos,exemplos_ambiguos,colisoes_lema_alvo_preservadas,corpus_base,substituicao_alvos
+merged_df__com_substituicao,1,todos,111820,18039438,0,0,,,merged_df,com_substituicao
+merged_df__com_substituicao,2,todos,111820,18039438,279184,0,,0.0,merged_df,com_substituicao
+merged_df__sem_substituicao,1,todos,111820,18039438,0,0,,,merged_df,sem_substituicao
+merged_df__sem_substituicao,2,todos,111820,18039438,277519,0,,1775.0,merged_df,sem_substituicao

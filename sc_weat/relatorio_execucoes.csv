@@ -1,0 +1,13 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,status,erro,segundos,corpus_base,substituicao_alvos
+merged_df__com_substituicao,word2vec,1,todos,ok,,4644.71,merged_df,com_substituicao
+merged_df__com_substituicao,word2vec,2,todos,ok,,7693.61,merged_df,com_substituicao
+merged_df__sem_substituicao,word2vec,1,todos,ok,,2912.33,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,2,todos,ok,,4964.38,merged_df,sem_substituicao
+merged_df__com_substituicao,fasttext,1,todos,ok,,45043.5,merged_df,com_substituicao
+merged_df__com_substituicao,fasttext,2,todos,ok,,16495.43,merged_df,com_substituicao
+merged_df__sem_substituicao,fasttext,1,todos,ok,,8092.4,merged_df,sem_substituicao
+merged_df__sem_substituicao,fasttext,2,todos,ok,,5892.47,merged_df,sem_substituicao
+merged_df__com_substituicao,glove,1,todos,ok,,1334.4,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,ok,,1464.25,merged_df,com_substituicao
+merged_df__sem_substituicao,glove,1,todos,ok,,1534.99,merged_df,sem_substituicao
+merged_df__sem_substituicao,glove,2,todos,ok,,2950.32,merged_df,sem_substituicao

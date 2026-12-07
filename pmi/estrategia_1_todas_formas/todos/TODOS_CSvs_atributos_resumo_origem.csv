@@ -1,0 +1,34 @@
+﻿csv_origem,estrategia,conjunto_atributos,origem,atributos_na_lista,atributos_encontrados_janelas,contextos_com_atributo,atributos_pmi_min_1,contextos_pmi_min_1,atributos_pmi_min_5,contextos_pmi_min_5,atributos_pmi_min_10,contextos_pmi_min_10,atributos_pmi_min_15,contextos_pmi_min_15,atributos_pmi_min_20,contextos_pmi_min_20,atributos_pmi_min_25,contextos_pmi_min_25,corpus_base,substituicao_alvos
+forro__com_substituicao,1,todos,Chen,140,140,2192,140,2192,74,2076,43,1873,34,1766,25,1608,21,1522,forro,com_substituicao
+forro__com_substituicao,1,todos,Lopes,156,156,1731,156,1731,91,1590,62,1402,41,1164,30,975,20,761,forro,com_substituicao
+forro__sem_substituicao,1,todos,Chen,142,142,2376,142,2376,74,2255,44,2058,35,1951,26,1793,22,1707,forro,sem_substituicao
+forro__sem_substituicao,1,todos,Chen + Lopes,1,1,6,1,6,1,6,0,0,0,0,0,0,0,0,forro,sem_substituicao
+forro__sem_substituicao,1,todos,Lopes,154,154,1716,154,1716,90,1577,61,1389,41,1164,30,975,20,761,forro,sem_substituicao
+funk__com_substituicao,1,todos,Chen,174,174,2512,174,2512,95,2359,58,2110,47,1982,38,1828,31,1668,funk,com_substituicao
+funk__com_substituicao,1,todos,Chen + Lopes,1,1,4,1,4,0,0,0,0,0,0,0,0,0,0,funk,com_substituicao
+funk__com_substituicao,1,todos,Lopes,173,173,2332,173,2332,99,2178,68,1969,45,1697,34,1510,28,1375,funk,com_substituicao
+funk__sem_substituicao,1,todos,Chen,175,175,2776,175,2776,96,2623,60,2381,49,2253,39,2083,32,1923,funk,sem_substituicao
+funk__sem_substituicao,1,todos,Chen + Lopes,1,1,4,1,4,0,0,0,0,0,0,0,0,0,0,funk,sem_substituicao
+funk__sem_substituicao,1,todos,Lopes,179,179,2391,179,2391,101,2225,70,2016,46,1730,35,1543,29,1408,funk,sem_substituicao
+mpb__com_substituicao,1,todos,Chen,196,196,2621,196,2621,85,2407,60,2242,44,2066,33,1882,25,1708,mpb,com_substituicao
+mpb__com_substituicao,1,todos,Chen + Lopes,1,1,17,1,17,1,17,1,17,1,17,0,0,0,0,mpb,com_substituicao
+mpb__com_substituicao,1,todos,Lopes,181,181,2333,181,2333,93,2159,70,2007,49,1764,40,1606,27,1323,mpb,com_substituicao
+mpb__sem_substituicao,1,todos,Chen,198,198,2836,198,2836,87,2619,62,2454,46,2278,35,2094,27,1920,mpb,sem_substituicao
+mpb__sem_substituicao,1,todos,Chen + Lopes,1,1,17,1,17,1,17,1,17,1,17,0,0,0,0,mpb,sem_substituicao
+mpb__sem_substituicao,1,todos,Lopes,179,179,2305,179,2305,92,2137,69,1985,48,1742,39,1584,27,1323,mpb,sem_substituicao
+sertanejo__com_substituicao,1,todos,Chen,220,220,7098,220,7098,122,6894,86,6660,69,6463,68,6445,62,6317,sertanejo,com_substituicao
+sertanejo__com_substituicao,1,todos,Chen + Lopes,1,1,28,1,28,1,28,1,28,1,28,1,28,1,28,sertanejo,com_substituicao
+sertanejo__com_substituicao,1,todos,Lopes,208,208,5296,208,5296,134,5150,104,4942,91,4795,76,4535,63,4247,sertanejo,com_substituicao
+sertanejo__sem_substituicao,1,todos,Chen,221,221,7525,221,7525,123,7323,87,7089,70,6892,69,6874,63,6746,sertanejo,sem_substituicao
+sertanejo__sem_substituicao,1,todos,Chen + Lopes,1,1,28,1,28,1,28,1,28,1,28,1,28,1,28,sertanejo,sem_substituicao
+sertanejo__sem_substituicao,1,todos,Lopes,203,203,5283,203,5283,133,5145,104,4942,91,4795,76,4535,63,4247,sertanejo,sem_substituicao
+merged_df__com_substituicao,1,todos,Chen,373,373,27123,373,27123,248,26871,179,26434,146,26035,132,25795,120,25533,merged_df,com_substituicao
+merged_df__com_substituicao,1,todos,Chen + Lopes,1,1,114,1,114,1,114,1,114,1,114,1,114,1,114,merged_df,com_substituicao
+merged_df__com_substituicao,1,todos,Lopes,311,311,22715,311,22715,238,22566,192,22271,169,21989,145,21577,132,21285,merged_df,com_substituicao
+merged_df__sem_substituicao,1,todos,Chen,377,377,29267,377,29267,250,29010,181,28573,148,28174,133,27919,121,27657,merged_df,sem_substituicao
+merged_df__sem_substituicao,1,todos,Chen + Lopes,1,1,114,1,114,1,114,1,114,1,114,1,114,1,114,merged_df,sem_substituicao
+merged_df__sem_substituicao,1,todos,Lopes,313,313,22814,313,22814,239,22660,193,22364,169,22068,145,21657,133,21385,merged_df,sem_substituicao
+pagode__com_substituicao,1,todos,Chen,139,139,1348,139,1348,62,1213,35,1040,22,882,17,797,13,712,pagode,com_substituicao
+pagode__com_substituicao,1,todos,Lopes,148,148,1118,148,1118,67,950,43,782,24,562,17,444,8,243,pagode,com_substituicao
+pagode__sem_substituicao,1,todos,Chen,140,140,1492,140,1492,63,1355,36,1182,23,1024,18,939,14,854,pagode,sem_substituicao
+pagode__sem_substituicao,1,todos,Lopes,149,149,1153,149,1153,68,985,44,817,25,597,18,479,9,278,pagode,sem_substituicao
