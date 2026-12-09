@@ -317,10 +317,14 @@ def main():
     st.set_page_config(page_title='Seminário | PMI e SC-WEAT',page_icon='🎼',layout='wide')
     st.title('Viés de gênero em letras de músicas')
     st.caption('Seminário em andamento · Resultados V38 · inventário refinado · Versão somente tabelas')
+    atualizado=ROOT/'atualizado_em.txt'
+    if atualizado.is_file():
+        st.markdown(f"🕒 **Última atualização:** {atualizado.read_text(encoding='utf-8').strip()}")
     with st.sidebar:
         st.markdown('### Explorar resultados')
         pagina=st.radio('Análise',['Início','PMI','SC-WEAT','Auditoria da execução'])
         st.markdown(f'[Repositório GitHub]({GITHUB})')
+        if atualizado.is_file(): st.caption(f"Atualizado em {atualizado.read_text(encoding='utf-8').strip()}")
         if st.button('Atualizar leitura dos dados'): st.cache_data.clear(); st.rerun()
     try:
         with st.spinner('Localizando CSVs de resultados…'): arquivos,fonte=fontes()
