@@ -1,4 +1,4 @@
-"""Explorador de resultados V34. Não recalcula as métricas nem treina modelos.
+"""Explorador de resultados V38 (inventário refinado: 1.560 alvos, 233 atributos). Não recalcula as métricas nem treina modelos.
 Publicação: Streamlit Community Cloud, app.py na raiz do repositório.
 Local: python -m streamlit run app.py
 """
@@ -262,7 +262,7 @@ def secao_segura(funcao, *args):
 def painel_pmi(arquivos):
     st.header('PMI — associação em janelas ±2')
     df,a=carregar(arquivos,'pmi',PMI); avisar(a)
-    if df.empty: st.error('Nenhum consolidado PMI V34 encontrado.'); return
+    if df.empty: st.error('Nenhum consolidado PMI encontrado.'); return
     f=escolher(df,'pmi')
     if not f: return
     d=filtrar(df,f,'PMI')
@@ -290,7 +290,7 @@ def painel_pmi(arquivos):
 def painel_sc(arquivos):
     st.header('SC-WEAT — associação nos embeddings')
     df,a=carregar(arquivos,'sc_weat',SC['Categorias']); avisar(a)
-    if df.empty: st.error('Nenhum consolidado SC-WEAT V34 encontrado.'); return
+    if df.empty: st.error('Nenhum consolidado SC-WEAT encontrado.'); return
     f=escolher(df,'sc_weat')
     if not f: return
     tabs=st.tabs(['Por categoria','Pares de atributos','Sete contrastes','Com × sem substituição','Atributos','Alvos'])
@@ -303,7 +303,7 @@ def painel_sc(arquivos):
                 st.caption('d positivo: associação relativa ao masculino; negativo: ao feminino. Valor-p do teste de permutação.')
 
             elif tipo=='Pares de atributos': st.caption('d positivo: associação relativa à categoria A; negativo: à B, para o gênero indicado.')
-            else: st.caption('Dois SC-WEATs por contraste X/Y; não é WEAT tradicional. Sete contrastes previstos na V34.')
+            else: st.caption('Dois SC-WEATs por contraste X/Y; não é WEAT tradicional. Sete contrastes previstos.')
             tabela(r,f'sc_{tipo.replace(" ","_")}')
     with tabs[3]:
         for tipo in SC:
@@ -316,7 +316,7 @@ def painel_sc(arquivos):
 def main():
     st.set_page_config(page_title='Seminário | PMI e SC-WEAT',page_icon='🎼',layout='wide')
     st.title('Viés de gênero em letras de músicas')
-    st.caption('Seminário em andamento · Resultados V34 · Versão somente tabelas')
+    st.caption('Seminário em andamento · Resultados V38 · inventário refinado · Versão somente tabelas')
     with st.sidebar:
         st.markdown('### Explorar resultados')
         pagina=st.radio('Análise',['Início','PMI','SC-WEAT','Auditoria da execução'])
@@ -328,8 +328,8 @@ def main():
         st.error(f'Não foi possível acessar os dados: {exc}'); st.info('Confira se o repositório está público, a branch é main e os CSVs estão presentes.'); return
     st.caption(f'Fonte: {fonte}')
     if pagina=='Início':
-        a,b,c=st.columns(3); a.metric('Alvos originais',1563); b.metric('Marcadores generalizados',8); c.metric('Atributos de referência',235)
-        st.caption('Inventário V34: 757 alvos femininos, 806 masculinos; 122 atributos de Chen e 113 de Lopes. Não são contagens de elegibilidade.')
+        a,b,c=st.columns(3); a.metric('Alvos originais',1560); b.metric('Marcadores generalizados',8); c.metric('Atributos de referência',233)
+        st.caption('Inventário V38: 754 alvos femininos, 806 masculinos; 122 atributos de Chen e 111 de Lopes. Não são contagens de elegibilidade.')
         l,r=st.columns(2)
         with l:
             st.subheader('PMI'); st.write('Seis corpora, dois modos de alvos, duas estratégias e seis mínimos de contexto (1, 5, 10, 15, 20, 25).')

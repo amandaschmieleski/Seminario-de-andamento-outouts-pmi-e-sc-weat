@@ -4,7 +4,7 @@ A coluna formas_encontradas da lista de 26/11 NÃO é importada; é calculada no
 Cada pasta de estratégia contém apenas 'todos' (Chen + Lopes).
 Cada pasta contém o PMI consolidado, as contagens e a pasta 'por_limite' com os mínimos 1, 5, 10, 15, 20, 25.
 Critério de mínimos: número de janelas que contêm a unidade (forma na estratégia 1; lema na estratégia 2).
-O conjunto completo possui 235 atributos (122 Chen e 113 Lopes).
+O conjunto completo possui 233 atributos (122 Chen e 111 Lopes).
 As mesmas janelas são usadas nas duas estratégias; contagem binária por janela, sem alterar a fórmula de PMI.
 As categorias e listas continuam incorporadas no script.
 Gráficos: suspensos; somente tabelas CSV.

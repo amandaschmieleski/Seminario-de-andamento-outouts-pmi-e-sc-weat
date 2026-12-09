@@ -1,7 +1,7 @@
 ﻿csv_origem,genero,alvo,ocorrencias_tokens,janelas_contexto,corpus_base,substituicao_alvos
 forro__com_substituicao,Feminino,ela_similares,12844,12844,forro,com_substituicao
 forro__com_substituicao,Feminino,familia_fem,1589,1589,forro,com_substituicao
-forro__com_substituicao,Feminino,nome_fem,4119,4119,forro,com_substituicao
+forro__com_substituicao,Feminino,nome_fem,3461,3461,forro,com_substituicao
 forro__com_substituicao,Feminino,outros_fem,293,293,forro,com_substituicao
 forro__com_substituicao,Masculino,ele_similares,8637,8637,forro,com_substituicao
 forro__com_substituicao,Masculino,familia_masc,1954,1954,forro,com_substituicao
@@ -34,7 +34,6 @@ forro__sem_substituicao,Feminino,aline,6,6,forro,sem_substituicao
 forro__sem_substituicao,Feminino,alzira,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,amalia,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,amanda,15,15,forro,sem_substituicao
-forro__sem_substituicao,Feminino,amara,1,1,forro,sem_substituicao
 forro__sem_substituicao,Feminino,amelia,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,americana,29,29,forro,sem_substituicao
 forro__sem_substituicao,Feminino,ana,43,43,forro,sem_substituicao
@@ -410,7 +409,6 @@ forro__sem_substituicao,Feminino,lilia,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,lilian,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,liliana,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,liliane,0,0,forro,sem_substituicao
-forro__sem_substituicao,Feminino,linda,657,657,forro,sem_substituicao
 forro__sem_substituicao,Feminino,lindalva,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,lindaura,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,lindinalva,0,0,forro,sem_substituicao
@@ -746,7 +744,6 @@ forro__sem_substituicao,Feminino,vicentina,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,victoria,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,vilma,1,1,forro,sem_substituicao
 forro__sem_substituicao,Feminino,virginia,0,0,forro,sem_substituicao
-forro__sem_substituicao,Feminino,vitoria,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,vivian,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,viviane,0,0,forro,sem_substituicao
 forro__sem_substituicao,Feminino,vizinha,63,63,forro,sem_substituicao
@@ -1572,7 +1569,7 @@ forro__sem_substituicao,Masculino,zaqueu,1,1,forro,sem_substituicao
 forro__sem_substituicao,Masculino,ze,3,3,forro,sem_substituicao
 funk__com_substituicao,Feminino,ela_similares,17416,17416,funk,com_substituicao
 funk__com_substituicao,Feminino,familia_fem,3074,3074,funk,com_substituicao
-funk__com_substituicao,Feminino,nome_fem,2626,2626,funk,com_substituicao
+funk__com_substituicao,Feminino,nome_fem,1875,1875,funk,com_substituicao
 funk__com_substituicao,Feminino,outros_fem,352,352,funk,com_substituicao
 funk__com_substituicao,Masculino,ele_similares,10275,10275,funk,com_substituicao
 funk__com_substituicao,Masculino,familia_masc,2732,2732,funk,com_substituicao
@@ -1605,7 +1602,6 @@ funk__sem_substituicao,Feminino,aline,5,5,funk,sem_substituicao
 funk__sem_substituicao,Feminino,alzira,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,amalia,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,amanda,8,8,funk,sem_substituicao
-funk__sem_substituicao,Feminino,amara,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,amelia,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,americana,6,6,funk,sem_substituicao
 funk__sem_substituicao,Feminino,ana,17,17,funk,sem_substituicao
@@ -1981,7 +1977,6 @@ funk__sem_substituicao,Feminino,lilia,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,lilian,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,liliana,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,liliane,0,0,funk,sem_substituicao
-funk__sem_substituicao,Feminino,linda,743,743,funk,sem_substituicao
 funk__sem_substituicao,Feminino,lindalva,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,lindaura,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,lindinalva,0,0,funk,sem_substituicao
@@ -2317,7 +2312,6 @@ funk__sem_substituicao,Feminino,vicentina,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,victoria,2,2,funk,sem_substituicao
 funk__sem_substituicao,Feminino,vilma,1,1,funk,sem_substituicao
 funk__sem_substituicao,Feminino,virginia,0,0,funk,sem_substituicao
-funk__sem_substituicao,Feminino,vitoria,8,8,funk,sem_substituicao
 funk__sem_substituicao,Feminino,vivian,0,0,funk,sem_substituicao
 funk__sem_substituicao,Feminino,viviane,1,1,funk,sem_substituicao
 funk__sem_substituicao,Feminino,vizinha,21,21,funk,sem_substituicao
@@ -3143,7 +3137,7 @@ funk__sem_substituicao,Masculino,zaqueu,2,2,funk,sem_substituicao
 funk__sem_substituicao,Masculino,ze,2,2,funk,sem_substituicao
 mpb__com_substituicao,Feminino,ela_similares,11192,11192,mpb,com_substituicao
 mpb__com_substituicao,Feminino,familia_fem,2259,2259,mpb,com_substituicao
-mpb__com_substituicao,Feminino,nome_fem,6168,6168,mpb,com_substituicao
+mpb__com_substituicao,Feminino,nome_fem,5380,5380,mpb,com_substituicao
 mpb__com_substituicao,Feminino,outros_fem,396,396,mpb,com_substituicao
 mpb__com_substituicao,Masculino,ele_similares,10746,10746,mpb,com_substituicao
 mpb__com_substituicao,Masculino,familia_masc,2381,2381,mpb,com_substituicao
@@ -3176,7 +3170,6 @@ mpb__sem_substituicao,Feminino,aline,5,5,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,alzira,40,40,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,amalia,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,amanda,7,7,mpb,sem_substituicao
-mpb__sem_substituicao,Feminino,amara,2,2,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,amelia,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,americana,24,24,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,ana,115,115,mpb,sem_substituicao
@@ -3552,7 +3545,6 @@ mpb__sem_substituicao,Feminino,lilia,1,1,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,lilian,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,liliana,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,liliane,0,0,mpb,sem_substituicao
-mpb__sem_substituicao,Feminino,linda,785,785,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,lindalva,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,lindaura,1,1,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,lindinalva,0,0,mpb,sem_substituicao
@@ -3888,7 +3880,6 @@ mpb__sem_substituicao,Feminino,vicentina,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,victoria,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,vilma,4,4,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,virginia,1,1,mpb,sem_substituicao
-mpb__sem_substituicao,Feminino,vitoria,1,1,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,vivian,0,0,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,viviane,1,1,mpb,sem_substituicao
 mpb__sem_substituicao,Feminino,vizinha,51,51,mpb,sem_substituicao
@@ -4714,7 +4705,7 @@ mpb__sem_substituicao,Masculino,zaqueu,2,2,mpb,sem_substituicao
 mpb__sem_substituicao,Masculino,ze,3,3,mpb,sem_substituicao
 sertanejo__com_substituicao,Feminino,ela_similares,32674,32674,sertanejo,com_substituicao
 sertanejo__com_substituicao,Feminino,familia_fem,4325,4325,sertanejo,com_substituicao
-sertanejo__com_substituicao,Feminino,nome_fem,8816,8816,sertanejo,com_substituicao
+sertanejo__com_substituicao,Feminino,nome_fem,6952,6952,sertanejo,com_substituicao
 sertanejo__com_substituicao,Feminino,outros_fem,555,555,sertanejo,com_substituicao
 sertanejo__com_substituicao,Masculino,ele_similares,22370,22370,sertanejo,com_substituicao
 sertanejo__com_substituicao,Masculino,familia_masc,5824,5824,sertanejo,com_substituicao
@@ -4747,7 +4738,6 @@ sertanejo__sem_substituicao,Feminino,aline,13,13,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,alzira,1,1,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,amalia,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,amanda,10,10,sertanejo,sem_substituicao
-sertanejo__sem_substituicao,Feminino,amara,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,amelia,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,americana,17,17,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,ana,94,94,sertanejo,sem_substituicao
@@ -5123,7 +5113,6 @@ sertanejo__sem_substituicao,Feminino,lilia,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,lilian,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,liliana,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,liliane,0,0,sertanejo,sem_substituicao
-sertanejo__sem_substituicao,Feminino,linda,1854,1854,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,lindalva,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,lindaura,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,lindinalva,0,0,sertanejo,sem_substituicao
@@ -5459,7 +5448,6 @@ sertanejo__sem_substituicao,Feminino,vicentina,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,victoria,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,vilma,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,virginia,1,1,sertanejo,sem_substituicao
-sertanejo__sem_substituicao,Feminino,vitoria,10,10,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,vivian,1,1,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,viviane,0,0,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Feminino,vizinha,179,179,sertanejo,sem_substituicao
@@ -6285,7 +6273,7 @@ sertanejo__sem_substituicao,Masculino,zaqueu,3,3,sertanejo,sem_substituicao
 sertanejo__sem_substituicao,Masculino,ze,0,0,sertanejo,sem_substituicao
 merged_df__com_substituicao,Feminino,ela_similares,127477,127477,merged_df,com_substituicao
 merged_df__com_substituicao,Feminino,familia_fem,20754,20754,merged_df,com_substituicao
-merged_df__com_substituicao,Feminino,nome_fem,41680,41679,merged_df,com_substituicao
+merged_df__com_substituicao,Feminino,nome_fem,33676,33675,merged_df,com_substituicao
 merged_df__com_substituicao,Feminino,outros_fem,2930,2930,merged_df,com_substituicao
 merged_df__com_substituicao,Masculino,ele_similares,104638,104638,merged_df,com_substituicao
 merged_df__com_substituicao,Masculino,familia_masc,25868,25868,merged_df,com_substituicao
@@ -6318,7 +6306,6 @@ merged_df__sem_substituicao,Feminino,aline,64,64,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,alzira,43,43,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,amalia,1,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,amanda,100,100,merged_df,sem_substituicao
-merged_df__sem_substituicao,Feminino,amara,6,6,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,amelia,1,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,americana,134,134,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,ana,574,574,merged_df,sem_substituicao
@@ -6694,7 +6681,6 @@ merged_df__sem_substituicao,Feminino,lilia,2,2,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,lilian,4,4,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,liliana,3,3,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,liliane,0,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,Feminino,linda,7946,7946,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,lindalva,6,6,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,lindaura,2,2,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,lindinalva,0,0,merged_df,sem_substituicao
@@ -7030,7 +7016,6 @@ merged_df__sem_substituicao,Feminino,vicentina,9,9,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,victoria,20,20,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,vilma,14,14,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,virginia,5,5,merged_df,sem_substituicao
-merged_df__sem_substituicao,Feminino,vitoria,52,52,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,vivian,3,3,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,viviane,5,5,merged_df,sem_substituicao
 merged_df__sem_substituicao,Feminino,vizinha,576,576,merged_df,sem_substituicao
@@ -7856,7 +7841,7 @@ merged_df__sem_substituicao,Masculino,zaqueu,11,11,merged_df,sem_substituicao
 merged_df__sem_substituicao,Masculino,ze,22,22,merged_df,sem_substituicao
 pagode__com_substituicao,Feminino,ela_similares,6748,6748,pagode,com_substituicao
 pagode__com_substituicao,Feminino,familia_fem,969,969,pagode,com_substituicao
-pagode__com_substituicao,Feminino,nome_fem,1936,1936,pagode,com_substituicao
+pagode__com_substituicao,Feminino,nome_fem,1415,1415,pagode,com_substituicao
 pagode__com_substituicao,Feminino,outros_fem,207,207,pagode,com_substituicao
 pagode__com_substituicao,Masculino,ele_similares,5095,5095,pagode,com_substituicao
 pagode__com_substituicao,Masculino,familia_masc,1262,1262,pagode,com_substituicao
@@ -7889,7 +7874,6 @@ pagode__sem_substituicao,Feminino,aline,8,8,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,alzira,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,amalia,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,amanda,7,7,pagode,sem_substituicao
-pagode__sem_substituicao,Feminino,amara,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,amelia,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,americana,5,5,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,ana,10,10,pagode,sem_substituicao
@@ -8265,7 +8249,6 @@ pagode__sem_substituicao,Feminino,lilia,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,lilian,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,liliana,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,liliane,0,0,pagode,sem_substituicao
-pagode__sem_substituicao,Feminino,linda,518,518,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,lindalva,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,lindaura,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,lindinalva,0,0,pagode,sem_substituicao
@@ -8601,7 +8584,6 @@ pagode__sem_substituicao,Feminino,vicentina,6,6,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,victoria,2,2,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,vilma,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,virginia,0,0,pagode,sem_substituicao
-pagode__sem_substituicao,Feminino,vitoria,3,3,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,vivian,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,viviane,0,0,pagode,sem_substituicao
 pagode__sem_substituicao,Feminino,vizinha,40,40,pagode,sem_substituicao

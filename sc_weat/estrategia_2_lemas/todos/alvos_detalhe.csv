@@ -1,7 +1,7 @@
 ﻿csv_origem,modelo,estrategia,conjunto_atributos,genero,alvo,frequencia_vocab,elegivel_scweat,min_frequencia_alvos,motivo,usado_contraste_generos_balanceado,corpus_base,substituicao_alvos
 merged_df__com_substituicao,word2vec,2,todos,Feminino,ela_similares,127477,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,word2vec,2,todos,Feminino,familia_fem,20754,1,5,usado,1,merged_df,com_substituicao
-merged_df__com_substituicao,word2vec,2,todos,Feminino,nome_fem,41680,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,word2vec,2,todos,Feminino,nome_fem,33676,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,word2vec,2,todos,Feminino,outros_fem,2930,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,word2vec,2,todos,Masculino,ele_similares,104638,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,word2vec,2,todos,Masculino,familia_masc,25868,1,5,usado,1,merged_df,com_substituicao
@@ -34,7 +34,6 @@ merged_df__sem_substituicao,word2vec,2,todos,Feminino,aline,64,1,5,usado,1,merge
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,alzira,43,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,amalia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,amanda,100,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Feminino,amara,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,amelia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,americana,134,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,ana,574,1,5,usado,1,merged_df,sem_substituicao
@@ -410,7 +409,6 @@ merged_df__sem_substituicao,word2vec,2,todos,Feminino,lilia,0,0,5,ausente_ou_rar
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,lilian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,liliana,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,liliane,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Feminino,linda,7946,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,lindalva,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,lindaura,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,lindinalva,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -746,7 +744,6 @@ merged_df__sem_substituicao,word2vec,2,todos,Feminino,vicentina,9,1,5,usado,1,me
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,victoria,20,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,vilma,14,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,virginia,5,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Feminino,vitoria,52,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,vivian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,viviane,5,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Feminino,vizinha,576,1,5,usado,1,merged_df,sem_substituicao
@@ -1440,7 +1437,7 @@ merged_df__sem_substituicao,word2vec,2,todos,Masculino,rone,0,0,5,ausente_ou_rar
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,ronei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,roney,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,roni,8,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Masculino,rony,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,2,todos,Masculino,rony,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,roque,76,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,ruan,15,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,rubem,11,1,5,usado,1,merged_df,sem_substituicao
@@ -1523,7 +1520,7 @@ merged_df__sem_substituicao,word2vec,2,todos,Masculino,valter,13,1,5,usado,1,mer
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,vander,7,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,vanderlei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,vanderley,13,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Masculino,vando,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,2,todos,Masculino,vando,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,vicente,119,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,victor,120,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,vilmar,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -1550,7 +1547,7 @@ merged_df__sem_substituicao,word2vec,2,todos,Masculino,wanderson,0,0,5,ausente_o
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,washington,28,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,welinton,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,wellington,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,word2vec,2,todos,Masculino,welton,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,2,todos,Masculino,welton,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,wendel,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,wendell,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,wesley,25,1,5,usado,1,merged_df,sem_substituicao
@@ -1572,7 +1569,7 @@ merged_df__sem_substituicao,word2vec,2,todos,Masculino,zaqueu,11,1,5,usado,1,mer
 merged_df__sem_substituicao,word2vec,2,todos,Masculino,ze,22,1,5,usado,1,merged_df,sem_substituicao
 merged_df__com_substituicao,fasttext,2,todos,Feminino,ela_similares,127477,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,fasttext,2,todos,Feminino,familia_fem,20754,1,5,usado,1,merged_df,com_substituicao
-merged_df__com_substituicao,fasttext,2,todos,Feminino,nome_fem,41680,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,fasttext,2,todos,Feminino,nome_fem,33676,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,fasttext,2,todos,Feminino,outros_fem,2930,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,fasttext,2,todos,Masculino,ele_similares,104638,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,fasttext,2,todos,Masculino,familia_masc,25868,1,5,usado,1,merged_df,com_substituicao
@@ -1605,7 +1602,6 @@ merged_df__sem_substituicao,fasttext,2,todos,Feminino,aline,64,1,5,usado,1,merge
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,alzira,43,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,amalia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,amanda,100,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Feminino,amara,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,amelia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,americana,134,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,ana,574,1,5,usado,1,merged_df,sem_substituicao
@@ -1981,7 +1977,6 @@ merged_df__sem_substituicao,fasttext,2,todos,Feminino,lilia,0,0,5,ausente_ou_rar
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,lilian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,liliana,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,liliane,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Feminino,linda,7946,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,lindalva,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,lindaura,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,lindinalva,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -2317,7 +2312,6 @@ merged_df__sem_substituicao,fasttext,2,todos,Feminino,vicentina,9,1,5,usado,1,me
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,victoria,20,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,vilma,14,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,virginia,5,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Feminino,vitoria,52,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,vivian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,viviane,5,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Feminino,vizinha,576,1,5,usado,1,merged_df,sem_substituicao
@@ -3011,7 +3005,7 @@ merged_df__sem_substituicao,fasttext,2,todos,Masculino,rone,0,0,5,ausente_ou_rar
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,ronei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,roney,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,roni,8,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Masculino,rony,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,fasttext,2,todos,Masculino,rony,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,roque,76,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,ruan,15,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,rubem,11,1,5,usado,1,merged_df,sem_substituicao
@@ -3094,7 +3088,7 @@ merged_df__sem_substituicao,fasttext,2,todos,Masculino,valter,13,1,5,usado,1,mer
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,vander,7,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,vanderlei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,vanderley,13,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Masculino,vando,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,fasttext,2,todos,Masculino,vando,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,vicente,119,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,victor,120,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,vilmar,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -3121,7 +3115,7 @@ merged_df__sem_substituicao,fasttext,2,todos,Masculino,wanderson,0,0,5,ausente_o
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,washington,28,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,welinton,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,wellington,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,fasttext,2,todos,Masculino,welton,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,fasttext,2,todos,Masculino,welton,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,wendel,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,wendell,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,wesley,25,1,5,usado,1,merged_df,sem_substituicao
@@ -3143,7 +3137,7 @@ merged_df__sem_substituicao,fasttext,2,todos,Masculino,zaqueu,11,1,5,usado,1,mer
 merged_df__sem_substituicao,fasttext,2,todos,Masculino,ze,22,1,5,usado,1,merged_df,sem_substituicao
 merged_df__com_substituicao,glove,2,todos,Feminino,ela_similares,127477,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,glove,2,todos,Feminino,familia_fem,20754,1,5,usado,1,merged_df,com_substituicao
-merged_df__com_substituicao,glove,2,todos,Feminino,nome_fem,41680,1,5,usado,1,merged_df,com_substituicao
+merged_df__com_substituicao,glove,2,todos,Feminino,nome_fem,33676,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,glove,2,todos,Feminino,outros_fem,2930,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,glove,2,todos,Masculino,ele_similares,104638,1,5,usado,1,merged_df,com_substituicao
 merged_df__com_substituicao,glove,2,todos,Masculino,familia_masc,25868,1,5,usado,1,merged_df,com_substituicao
@@ -3176,7 +3170,6 @@ merged_df__sem_substituicao,glove,2,todos,Feminino,aline,64,1,5,usado,1,merged_d
 merged_df__sem_substituicao,glove,2,todos,Feminino,alzira,43,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,amalia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,amanda,100,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Feminino,amara,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,amelia,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,americana,134,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,ana,574,1,5,usado,1,merged_df,sem_substituicao
@@ -3552,7 +3545,6 @@ merged_df__sem_substituicao,glove,2,todos,Feminino,lilia,0,0,5,ausente_ou_raro,0
 merged_df__sem_substituicao,glove,2,todos,Feminino,lilian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,liliana,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,liliane,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Feminino,linda,7946,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,lindalva,6,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,lindaura,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,lindinalva,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -3888,7 +3880,6 @@ merged_df__sem_substituicao,glove,2,todos,Feminino,vicentina,9,1,5,usado,1,merge
 merged_df__sem_substituicao,glove,2,todos,Feminino,victoria,20,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,vilma,14,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,virginia,5,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Feminino,vitoria,52,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,vivian,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,viviane,5,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Feminino,vizinha,576,1,5,usado,1,merged_df,sem_substituicao
@@ -4582,7 +4573,7 @@ merged_df__sem_substituicao,glove,2,todos,Masculino,rone,0,0,5,ausente_ou_raro,0
 merged_df__sem_substituicao,glove,2,todos,Masculino,ronei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,roney,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,roni,8,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Masculino,rony,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,glove,2,todos,Masculino,rony,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,roque,76,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,ruan,15,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,rubem,11,1,5,usado,1,merged_df,sem_substituicao
@@ -4665,7 +4656,7 @@ merged_df__sem_substituicao,glove,2,todos,Masculino,valter,13,1,5,usado,1,merged
 merged_df__sem_substituicao,glove,2,todos,Masculino,vander,7,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,vanderlei,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,vanderley,13,1,5,usado,1,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Masculino,vando,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,glove,2,todos,Masculino,vando,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,vicente,119,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,victor,120,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,vilmar,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
@@ -4692,7 +4683,7 @@ merged_df__sem_substituicao,glove,2,todos,Masculino,wanderson,0,0,5,ausente_ou_r
 merged_df__sem_substituicao,glove,2,todos,Masculino,washington,28,1,5,usado,1,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,welinton,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,wellington,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
-merged_df__sem_substituicao,glove,2,todos,Masculino,welton,6,1,5,usado,1,merged_df,sem_substituicao
+merged_df__sem_substituicao,glove,2,todos,Masculino,welton,6,1,5,usado,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,wendel,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,wendell,0,0,5,ausente_ou_raro,0,merged_df,sem_substituicao
 merged_df__sem_substituicao,glove,2,todos,Masculino,wesley,25,1,5,usado,1,merged_df,sem_substituicao
